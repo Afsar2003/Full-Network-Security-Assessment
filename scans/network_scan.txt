@@ -1,0 +1,126 @@
+# Nmap 7.99 scan initiated Fri Jun 26 17:22:44 2026 as: nmap -sV -O -oN scans/network_scan.txt 192.168.0.0/24
+WARNING: Service 192.168.0.1:1900 had already soft-matched upnp, but now soft-matched rtsp; ignoring second value
+WARNING: Service 192.168.0.1:1900 had already soft-matched upnp, but now soft-matched sip; ignoring second value
+Nmap scan report for 192.168.0.1
+Host is up (0.0038s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT     STATE SERVICE  VERSION
+22/tcp   open  ssh      Dropbear sshd 2011.54 (protocol 2.0)
+53/tcp   open  domain   ISC BIND 9.18.31
+80/tcp   open  http     BusyBox http 1.19.4
+443/tcp  open  ssl/http BusyBox http 1.19.4
+1900/tcp open  upnp     MiniUPnP 1.8 (UPnP 1.1)
+1 service unrecognized despite returning data. If you know the service/version, please submit the following fingerprint at https://nmap.org/cgi-bin/submit.cgi?new-service :
+SF-Port1900-TCP:V=7.99%I=7%D=6/26%Time=6A3E6815%P=arm-apple-darwin25.3.0%r
+SF:(GetRequest,117,"HTTP/1\.0\x20404\x20Not\x20Found\r\nContent-Type:\x20t
+SF:ext/html\r\nConnection:\x20close\r\nContent-Length:\x20134\r\nServer:\x
+SF:20TP-Link/TP-Link\x20UPnP/1\.1\x20MiniUPnPd/1\.8\r\nExt:\r\n\r\n<HTML><
+SF:HEAD><TITLE>404\x20Not\x20Found</TITLE></HEAD><BODY><H1>Not\x20Found</H
+SF:1>The\x20requested\x20URL\x20was\x20not\x20found\x20on\x20this\x20serve
+SF:r\.</BODY></HTML>\r\n")%r(GenericLines,124,"\x20501\x20Not\x20Implement
+SF:ed\r\nContent-Type:\x20text/html\r\nConnection:\x20close\r\nContent-Len
+SF:gth:\x20149\r\nServer:\x20TP-Link/TP-Link\x20UPnP/1\.1\x20MiniUPnPd/1\.
+SF:8\r\nExt:\r\n\r\n<HTML><HEAD><TITLE>501\x20Not\x20Implemented</TITLE></
+SF:HEAD><BODY><H1>Not\x20Implemented</H1>The\x20HTTP\x20Method\x20is\x20no
+SF:t\x20implemented\x20by\x20this\x20server\.</BODY></HTML>\r\n")%r(HTTPOp
+SF:tions,12C,"HTTP/1\.0\x20501\x20Not\x20Implemented\r\nContent-Type:\x20t
+SF:ext/html\r\nConnection:\x20close\r\nContent-Length:\x20149\r\nServer:\x
+SF:20TP-Link/TP-Link\x20UPnP/1\.1\x20MiniUPnPd/1\.8\r\nExt:\r\n\r\n<HTML><
+SF:HEAD><TITLE>501\x20Not\x20Implemented</TITLE></HEAD><BODY><H1>Not\x20Im
+SF:plemented</H1>The\x20HTTP\x20Method\x20is\x20not\x20implemented\x20by\x
+SF:20this\x20server\.</BODY></HTML>\r\n")%r(RTSPRequest,12C,"RTSP/1\.0\x20
+SF:501\x20Not\x20Implemented\r\nContent-Type:\x20text/html\r\nConnection:\
+SF:x20close\r\nContent-Length:\x20149\r\nServer:\x20TP-Link/TP-Link\x20UPn
+SF:P/1\.1\x20MiniUPnPd/1\.8\r\nExt:\r\n\r\n<HTML><HEAD><TITLE>501\x20Not\x
+SF:20Implemented</TITLE></HEAD><BODY><H1>Not\x20Implemented</H1>The\x20HTT
+SF:P\x20Method\x20is\x20not\x20implemented\x20by\x20this\x20server\.</BODY
+SF:></HTML>\r\n")%r(FourOhFourRequest,117,"HTTP/1\.0\x20404\x20Not\x20Foun
+SF:d\r\nContent-Type:\x20text/html\r\nConnection:\x20close\r\nContent-Leng
+SF:th:\x20134\r\nServer:\x20TP-Link/TP-Link\x20UPnP/1\.1\x20MiniUPnPd/1\.8
+SF:\r\nExt:\r\n\r\n<HTML><HEAD><TITLE>404\x20Not\x20Found</TITLE></HEAD><B
+SF:ODY><H1>Not\x20Found</H1>The\x20requested\x20URL\x20was\x20not\x20found
+SF:\x20on\x20this\x20server\.</BODY></HTML>\r\n")%r(SIPOptions,12B,"SIP/2\
+SF:.0\x20501\x20Not\x20Implemented\r\nContent-Type:\x20text/html\r\nConnec
+SF:tion:\x20close\r\nContent-Length:\x20149\r\nServer:\x20TP-Link/TP-Link\
+SF:x20UPnP/1\.1\x20MiniUPnPd/1\.8\r\nExt:\r\n\r\n<HTML><HEAD><TITLE>501\x2
+SF:0Not\x20Implemented</TITLE></HEAD><BODY><H1>Not\x20Implemented</H1>The\
+SF:x20HTTP\x20Method\x20is\x20not\x20implemented\x20by\x20this\x20server\.
+SF:</BODY></HTML>\r\n");
+MAC Address: E8:48:B8:57:30:ED (TP-Link Systems)
+No exact OS matches for host (If you know what OS is running on it, see https://nmap.org/submit/ ).
+TCP/IP fingerprint:
+OS:SCAN(V=7.99%E=4%D=6/26%OT=22%CT=1%CU=35240%PV=Y%DS=1%DC=D%G=Y%M=E848B8%T
+OS:M=6A3E6831%P=arm-apple-darwin25.3.0)SEQ(SP=100%GCD=1%ISR=10B%TI=Z%CI=I%I
+OS:I=I%TS=8)SEQ(SP=104%GCD=1%ISR=109%TI=Z%CI=I%II=I%TS=8)SEQ(SP=106%GCD=1%I
+OS:SR=10B%TI=Z%CI=I%II=I%TS=8)SEQ(SP=106%GCD=3%ISR=10C%TI=Z%CI=I%II=I%TS=8)
+OS:SEQ(SP=F9%GCD=1%ISR=10B%TI=Z%CI=I%II=I%TS=8)OPS(O1=M5B4ST11NW6%O2=M5B4ST
+OS:11NW6%O3=M5B4NNT11NW6%O4=M5B4ST11NW6%O5=M5B4ST11NW6%O6=M5B4ST11)WIN(W1=3
+OS:890%W2=3890%W3=3890%W4=3890%W5=3890%W6=3890)ECN(R=Y%DF=Y%T=40%W=3908%O=M
+OS:5B4NNSNW6%CC=N%Q=)T1(R=Y%DF=Y%T=40%S=O%A=S+%F=AS%RD=0%Q=)T2(R=N)T3(R=N)T
+OS:4(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T5(R=Y%DF=Y%T=40%W=0%S=Z%A=S+
+OS:%F=AR%O=%RD=0%Q=)T6(R=Y%DF=Y%T=40%W=0%S=A%A=Z%F=R%O=%RD=0%Q=)T7(R=N)U1(R
+OS:=Y%DF=N%T=40%IPL=164%UN=0%RIPL=G%RID=G%RIPCK=G%RUCK=G%RUD=G)IE(R=Y%DFI=N
+OS:%T=40%CD=S)
+
+Network Distance: 1 hop
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+Nmap scan report for 192.168.0.176
+Host is up (0.0013s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE    VERSION
+3306/tcp open  mysql      MySQL (unauthorized)
+5000/tcp open  rtsp
+5432/tcp open  postgresql PostgreSQL DB
+7000/tcp open  rtsp
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5000-TCP:V=7.99%I=7%D=6/26%Time=6A3E6837%P=arm-apple-darwin25.3.0%r
+SF:(GetRequest,8F,"HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r
+SF:\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x201\r\nX-Ap
+SF:ple-RequestReceivedTimestamp:\x20225397421\r\n\r\n")%r(RTSPRequest,8F,"
+SF:RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20Air
+SF:Tunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x202\r\nX-Apple-RequestRecei
+SF:vedTimestamp:\x20225397473\r\n\r\n")%r(HTTPOptions,8F,"HTTP/1\.1\x20403
+SF:\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\
+SF:r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestReceivedTimestamp:\x2
+SF:0225402475\r\n\r\n")%r(FourOhFourRequest,8F,"HTTP/1\.1\x20403\x20Forbid
+SF:den\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple
+SF:-ProcessingTime:\x203\r\nX-Apple-RequestReceivedTimestamp:\x20225402482
+SF:\r\n\r\n")%r(SIPOptions,A1,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Le
+SF:ngth:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nCSeq:\x2042\x20OPTIONS\r
+SF:\nX-Apple-ProcessingTime:\x201\r\nX-Apple-RequestReceivedTimestamp:\x20
+SF:225402490\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5432-TCP:V=7.99%I=7%D=6/26%Time=6A3E6837%P=arm-apple-darwin25.3.0%r
+SF:(SMBProgNeg,90,"E\0\0\0\x8fSFATAL\0VFATAL\0C0A000\0Munsupported\x20fron
+SF:tend\x20protocol\x2065363\.19778:\x20server\x20supports\x203\.0\x20to\x
+SF:203\.0\0Fbackend_startup\.c\0L685\0RProcessStartupPacket\0\0")%r(Kerber
+SF:os,90,"E\0\0\0\x8fSFATAL\0VFATAL\0C0A000\0Munsupported\x20frontend\x20p
+SF:rotocol\x2027265\.28208:\x20server\x20supports\x203\.0\x20to\x203\.0\0F
+SF:backend_startup\.c\0L685\0RProcessStartupPacket\0\0");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port7000-TCP:V=7.99%I=7%D=6/26%Time=6A3E683C%P=arm-apple-darwin25.3.0%r
+SF:(RTSPRequest,8F,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\
+SF:r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x205\r\nX-A
+SF:pple-RequestReceivedTimestamp:\x20225397414\r\n\r\n")%r(GetRequest,8F,"
+SF:HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20Air
+SF:Tunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestRecei
+SF:vedTimestamp:\x20225402421\r\n\r\n")%r(HTTPOptions,8F,"HTTP/1\.1\x20403
+SF:\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\
+SF:r\nX-Apple-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x2
+SF:0225402437\r\n\r\n")%r(FourOhFourRequest,8F,"HTTP/1\.1\x20403\x20Forbid
+SF:den\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple
+SF:-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x20225402444
+SF:\r\n\r\n")%r(SIPOptions,A1,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Le
+SF:ngth:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nCSeq:\x2042\x20OPTIONS\r
+SF:\nX-Apple-ProcessingTime:\x205\r\nX-Apple-RequestReceivedTimestamp:\x20
+SF:225402451\r\n\r\n");
+Device type: general purpose
+Running: Apple macOS 11.X|12.X
+OS CPE: cpe:/o:apple:mac_os_x:11 cpe:/o:apple:mac_os_x:12
+OS details: Apple macOS 11 (Big Sur) - 12 (Monterey) (Darwin 20.5.0 - 21.6.0)
+Network Distance: 0 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Jun 26 17:23:41 2026 -- 256 IP addresses (2 hosts up) scanned in 57.27 seconds

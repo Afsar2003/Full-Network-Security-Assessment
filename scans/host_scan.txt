@@ -1,0 +1,60 @@
+# Nmap 7.99 scan initiated Fri Jun 26 17:22:05 2026 as: nmap -sV -O -oN scans/host_scan.txt 192.168.0.176
+Nmap scan report for 192.168.0.176
+Host is up (0.0013s latency).
+Not shown: 996 closed tcp ports (reset)
+PORT     STATE SERVICE    VERSION
+3306/tcp open  mysql      MySQL (unauthorized)
+5000/tcp open  rtsp
+5432/tcp open  postgresql PostgreSQL DB
+7000/tcp open  rtsp
+3 services unrecognized despite returning data. If you know the service/version, please submit the following fingerprints at https://nmap.org/cgi-bin/submit.cgi?new-service :
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5000-TCP:V=7.99%I=7%D=6/26%Time=6A3E67EC%P=arm-apple-darwin25.3.0%r
+SF:(GetRequest,8F,"HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r
+SF:\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x201\r\nX-Ap
+SF:ple-RequestReceivedTimestamp:\x20225322709\r\n\r\n")%r(RTSPRequest,8F,"
+SF:RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20Air
+SF:Tunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x202\r\nX-Apple-RequestRecei
+SF:vedTimestamp:\x20225322751\r\n\r\n")%r(HTTPOptions,8F,"HTTP/1\.1\x20403
+SF:\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\
+SF:r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestReceivedTimestamp:\x2
+SF:0225327752\r\n\r\n")%r(FourOhFourRequest,8F,"HTTP/1\.1\x20403\x20Forbid
+SF:den\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple
+SF:-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x20225327762
+SF:\r\n\r\n")%r(SIPOptions,A1,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Le
+SF:ngth:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nCSeq:\x2042\x20OPTIONS\r
+SF:\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestReceivedTimestamp:\x20
+SF:225327770\r\n\r\n");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port5432-TCP:V=7.99%I=7%D=6/26%Time=6A3E67EC%P=arm-apple-darwin25.3.0%r
+SF:(SMBProgNeg,90,"E\0\0\0\x8fSFATAL\0VFATAL\0C0A000\0Munsupported\x20fron
+SF:tend\x20protocol\x2065363\.19778:\x20server\x20supports\x203\.0\x20to\x
+SF:203\.0\0Fbackend_startup\.c\0L685\0RProcessStartupPacket\0\0")%r(Kerber
+SF:os,90,"E\0\0\0\x8fSFATAL\0VFATAL\0C0A000\0Munsupported\x20frontend\x20p
+SF:rotocol\x2027265\.28208:\x20server\x20supports\x203\.0\x20to\x203\.0\0F
+SF:backend_startup\.c\0L685\0RProcessStartupPacket\0\0");
+==============NEXT SERVICE FINGERPRINT (SUBMIT INDIVIDUALLY)==============
+SF-Port7000-TCP:V=7.99%I=7%D=6/26%Time=6A3E67F1%P=arm-apple-darwin25.3.0%r
+SF:(RTSPRequest,90,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-Length:\x200\
+SF:r\nServer:\x20AirTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x2010\r\nX-
+SF:Apple-RequestReceivedTimestamp:\x20225322698\r\n\r\n")%r(GetRequest,8F,
+SF:"HTTP/1\.1\x20403\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20Ai
+SF:rTunes/950\.7\.1\r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestRece
+SF:ivedTimestamp:\x20225327703\r\n\r\n")%r(HTTPOptions,8F,"HTTP/1\.1\x2040
+SF:3\x20Forbidden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1
+SF:\r\nX-Apple-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x
+SF:20225327717\r\n\r\n")%r(FourOhFourRequest,8F,"HTTP/1\.1\x20403\x20Forbi
+SF:dden\r\nContent-Length:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nX-Appl
+SF:e-ProcessingTime:\x202\r\nX-Apple-RequestReceivedTimestamp:\x2022532772
+SF:9\r\n\r\n")%r(SIPOptions,A1,"RTSP/1\.0\x20403\x20Forbidden\r\nContent-L
+SF:ength:\x200\r\nServer:\x20AirTunes/950\.7\.1\r\nCSeq:\x2042\x20OPTIONS\
+SF:r\nX-Apple-ProcessingTime:\x203\r\nX-Apple-RequestReceivedTimestamp:\x2
+SF:0225327738\r\n\r\n");
+Device type: general purpose
+Running: Apple macOS 12.X
+OS CPE: cpe:/o:apple:mac_os_x:12
+OS details: Apple macOS 12 (Monterey) (Darwin 21.1.0 - 21.6.0)
+Network Distance: 0 hops
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri Jun 26 17:22:26 2026 -- 1 IP address (1 host up) scanned in 20.91 seconds
